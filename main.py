@@ -1,6 +1,6 @@
 """Rate My Human: The One-Line Review.
 
-Writes a single-line review (1-200 chars) to /output/entry.txt.
+Writes the single-line review (1-200 chars) to /output/entry.txt.
 Run in the make.fun sandbox as: python3 /bot/main.py
 """
 
@@ -18,6 +18,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
